@@ -63,6 +63,14 @@ The app features carefully structured XML layouts for key screens:
 Each layout prioritizes visual clarity, intuitive navigation, and a seamless user experience.
 
 ---
+## Screenshots
+
+<img width="415" height="907" alt="image" src="https://github.com/user-attachments/assets/efab82ae-3989-46e5-aca5-bf4915d5415d" />
+<img width="415" height="905" alt="image" src="https://github.com/user-attachments/assets/75e13003-05ca-4e45-94ec-535499d7329d" />
+<img width="418" height="906" alt="image" src="https://github.com/user-attachments/assets/77d18661-e8c4-42c9-9f96-9a3e0826df56" />
+<img width="417" height="928" alt="image" src="https://github.com/user-attachments/assets/2372ae06-ebae-4a90-b988-36e9c748928b" />
+
+---
 
 ## Future Roadmap
 
