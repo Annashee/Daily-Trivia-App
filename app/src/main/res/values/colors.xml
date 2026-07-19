@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <color name="black">#FF000000</color>
+        <color name="white">#FFFFFFFF</color>
+        <color name="light_green">#606C38</color>
+        <color name="dark_green">#283618</color>
+        <color name="light_brown">#D3B054</color>
+        <color name="dark_brown">#7F4F24</color>
+        <color name="olive_bg">#656D4A</color>
+        <color name="simple_green">#6A994E</color>
+        <color name="orange">#BC6C25</color>
+        <color name="one_green">#386641</color>
+        <color name="lumo_green">#A7C957</color>
+</resources>

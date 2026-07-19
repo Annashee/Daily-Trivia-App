@@ -1,0 +1,71 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/light_brown">
+
+    <!-- Timer Display -->
+    <TextView
+        android:id="@+id/timer_display"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00"
+        android:textColor="#F8FFF8"
+        android:textSize="60sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Question Text -->
+    <TextView
+        android:id="@+id/true_false_question_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Is the capital of France Paris?"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:paddingBottom="16dp"/>
+
+    <!-- True/False Buttons -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <!-- True Button -->
+        <Button
+            android:id="@+id/true_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="True"
+            android:background="@color/light_green"
+            android:textColor="@android:color/white"
+            android:padding="16dp"
+            android:textSize="18sp"/>
+
+        <!-- False Button -->
+        <Button
+            android:id="@+id/false_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="False"
+            android:background="@color/dark_green"
+            android:textColor="@android:color/white"
+            android:padding="16dp"
+            android:textSize="18sp"/>
+    </LinearLayout>
+
+    <!-- Finish Button (Visible only at the last question) -->
+    <Button
+        android:id="@+id/finish_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"
+        android:background="@color/dark_green"
+        android:padding="16dp"
+        android:text="Finish"
+        android:textColor="@android:color/white"
+        android:visibility="gone"/>
+</LinearLayout>

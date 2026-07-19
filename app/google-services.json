@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059140992444",
+    "project_id": "csc306firebase",
+    "storage_bucket": "csc306firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059140992444:android:5db02647f1cc5908bbbfb9",
+        "android_client_info": {
+          "package_name": "com.example.csc306_coursework"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATT6THi41-7OpZEcHLLM-5FZ-PB8BPCtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
